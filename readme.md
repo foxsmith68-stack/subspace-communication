@@ -51,3 +51,29 @@ The SSC system consists of four primary components:
 
 4. **Corridor Receiver (CR)**  
    Reconstructs the original signal
+
+## Repository Structure  
+/papers
+theory.pdf
+engineering.pdf
+
+/diagrams
+block-diagram.png
+
+/src
+(optional future code)
+
+/notes
+development-notes.md
+
+
+---
+
+## License  
+This project is released under **CC BY 4.0**, allowing sharing and adaptation with attribution.
+
+---
+
+## Author  
+Todd E. Daugherty N9OGL — speculative physicist, worldbuilder, amateur radio operator, and creator of Fold‑Space Theory.
+
